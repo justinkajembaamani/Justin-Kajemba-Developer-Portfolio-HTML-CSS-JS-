@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="AKJ – Amani Kajemba Justin, Full-Stack Developer portfolio">
+  <title>AKJ – Full-Stack Developer Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main" data-en="Skip to content" data-fr="Aller au contenu">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="AKJ home">AKJ<span>.</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="nav" aria-label="Toggle menu">☰</button>
+      <nav id="nav" class="nav" aria-label="Main">
+        <a href="#home" data-en="Home" data-fr="Accueil">Home</a>
+        <a href="#about" data-en="About" data-fr="À propos">About</a>
+        <a href="#expertise" data-en="Expertise" data-fr="Expertise">Expertise</a>
+        <a href="#projects" data-en="Projects" data-fr="Projets">Projects</a>
+        <a href="#contact" data-en="Contact" data-fr="Contact">Contact</a>
+      </nav>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button id="btnEN" class="active" aria-pressed="true">EN</button>
+        <button id="btnFR" aria-pressed="false">FR</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="home" class="hero">
+      <div class="container hero-inner">
+        <div>
+          <p class="eyebrow" data-en="Full-Stack Developer" data-fr="Développeur Full-Stack">Full-Stack Developer</p>
+          <h1>Amani Kajemba Justin</h1>
+          <p class="lead" data-en="I build secure, reliable web applications with Symfony and modern web technologies."
+             data-fr="Je conçois des applications web sécurisées et fiables avec Symfony et les technologies web modernes.">
+            I build secure, reliable web applications with Symfony and modern web technologies.</p>
+          <div class="actions">
+            <a class="btn" href="#projects" data-en="View projects" data-fr="Voir les projets">View projects</a>
+            <a class="btn btn-outline" href="#contact" data-en="Contact me" data-fr="Me contacter">Contact me</a>
+          </div>
+        </div>
+        <img src="images/profile.svg" alt="Illustration of a developer working at a laptop" width="320" height="320">
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container">
+        <h2 data-en="About" data-fr="À propos">About</h2>
+        <p data-en="I am a third-year Software Engineering student at Université des Mascareignes in Mauritius and the founder of CyberGuard, a cybersecurity startup for SMEs in francophone Africa. I have worked on Symfony web development and IoT coordination during internships."
+           data-fr="Je suis étudiant en 3e année de génie logiciel à l'Université des Mascareignes (Maurice) et fondateur de CyberGuard, une startup de cybersécurité pour les PME d'Afrique francophone. J'ai travaillé sur du développement Symfony et de la coordination IoT pendant mes stages.">
+          I am a third-year Software Engineering student at Université des Mascareignes in Mauritius and the founder of CyberGuard, a cybersecurity startup for SMEs in francophone Africa. I have worked on Symfony web development and IoT coordination during internships.</p>
+      </div>
+    </section>
+
+    <section id="expertise" class="section alt">
+      <div class="container">
+        <h2 data-en="Expertise" data-fr="Expertise">Expertise</h2>
+        <ul class="cards">
+          <li class="card">
+            <h3>Backend</h3>
+            <p>PHP, Symfony, REST APIs, MySQL</p>
+          </li>
+          <li class="card">
+            <h3>Frontend</h3>
+            <p>HTML, CSS, JavaScript</p>
+          </li>
+          <li class="card">
+            <h3 data-en="Security" data-fr="Sécurité">Security</h3>
+            <p data-en="Authentication, roles, secure coding" data-fr="Authentification, rôles, code sécurisé">Authentication, roles, secure coding</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="container">
+        <h2 data-en="Projects" data-fr="Projets">Projects</h2>
+        <ul class="cards">
+          <li class="card">
+            <img src="images/crm.svg" alt="Dashboard icon representing the Symfony CRM project" width="64" height="64">
+            <h3>Symfony CRM</h3>
+            <p data-en="Customer management with roles, security, tests and deployment."
+               data-fr="Gestion de clients avec rôles, sécurité, tests et déploiement.">Customer management with roles, security, tests and deployment.</p>
+          </li>
+          <li class="card">
+            <img src="images/siem.svg" alt="Shield icon representing the SIEM Monitoring project" width="64" height="64">
+            <h3>SIEM Monitoring</h3>
+            <p data-en="Security event collection and monitoring dashboard."
+               data-fr="Collecte d'événements de sécurité et tableau de bord de supervision.">Security event collection and monitoring dashboard.</p>
+          </li>
+          <li class="card">
+            <img src="images/field.svg" alt="Map pin icon representing the Field Service App project" width="64" height="64">
+            <h3>Field Service App</h3>
+            <p data-en="Management of technician interventions in the field."
+               data-fr="Gestion des interventions des techniciens sur le terrain.">Management of technician interventions in the field.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contact" class="section alt">
+      <div class="container narrow">
+        <h2 data-en="Contact" data-fr="Contact">Contact</h2>
+        <form id="contactForm" novalidate>
+          <label for="name" data-en="Name" data-fr="Nom">Name</label>
+          <input id="name" name="name" type="text" required autocomplete="name">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required autocomplete="email">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+          <p id="formStatus" class="status" role="status" aria-live="polite"></p>
+          <button class="btn" type="submit" data-en="Send" data-fr="Envoyer">Send</button>
+        </form>
+        <p class="mail">amani.kajemba@akj.dev</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> AKJ. <span data-en="All rights reserved." data-fr="Tous droits réservés.">All rights reserved.</span></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
